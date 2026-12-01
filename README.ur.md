@@ -2,7 +2,7 @@
 
 > ⚠️ **یہ ترجمہ کمیونٹی شراکت کے لیے کھلا ہے۔** بہتری کے لیے، [issue](https://github.com/Wolfgangrush/wolfgang-rush-marketplace/issues) کھولیں یا pull request بھیجیں۔
 
-Claude Code کے لیے open-source plugin خاندان — بھارتی عدالتوں کے لیے litigation drafting کے واسطے۔ چودہ عدالت-مخصوص drafting plugin، ہر ایک چھ-agent pipeline (Reader → Format → Drafter → Verifier → Refiner → Overseer) کے ساتھ۔
+Claude Code کے لیے open-source plugin خاندان — بھارتی عدالتوں کے لیے litigation drafting کے واسطے۔ چودہ عدالت-مخصوص drafting plugin، ہر ایک چھ-agent pipeline (Reader → Formatter → Drafter → Verifier → Refiner → Overseer) کے ساتھ۔
 
 MIT لائسنس کے تحت۔ کوئی telemetry نہیں۔ کوئی user account نہیں۔ مکمل طور پر آپ کے مقامی Claude Code installation میں چلتا ہے۔
 
@@ -27,13 +27,13 @@ MIT لائسنس کے تحت۔ کوئی telemetry نہیں۔ کوئی user accou
 
 ## 14 plugins
 
-ہر plugin کے لیے release link کے ساتھ مرکزی README کا **The 14 plugins** جدول دیکھیں۔
+ہر plugin کے لیے source repository link کے ساتھ مرکزی README کا **The 14 plugins** جدول دیکھیں۔
 
 ---
 
 ## رازداری
 
-Wolfgang Rush plugin خاندان آپ کا کوئی بھی data **جمع نہیں کرتا، محفوظ نہیں کرتا، یا منتقل نہیں کرتا۔** سب کچھ آپ کے مقامی Claude Code installation میں چلتا ہے۔ مکمل تفصیلات: [PRIVACY.md](PRIVACY.md)
+Wolfgang Rush plugin خاندان ناشر کے لیے آپ کا کوئی بھی data **جمع یا محفوظ نہیں کرتا**، لیکن آپ جو case documents اور prompts لوڈ کرتے ہیں وہ آپ کے استعمال کردہ AI model (Anthropic کے Claude API — Claude یا Gemini) کو بھیجے جاتے ہیں، اور model اصل نام، نمبر اور اعداد و شمار دیکھتا ہے۔ `case-facts.md` میں `[Placeholder]` لیبل محض drafting میں مدد کے لیے ہیں، **رازداری کا کوئی کنٹرول نہیں**۔ اگر رازداری درکار ہو تو دستاویزات لوڈ کرنے سے پہلے مؤکل کی شناختی معلومات ہٹا دیں یا چھپا دیں (اس کے لیے علیحدہ [pseudonymisation-gateway](https://github.com/Wolfgangrush/pseudonymisation-gateway) repository کو اختیاری دستی مرحلے کے طور پر خود استعمال کیا جا سکتا ہے)۔ مکمل تفصیلات: [PRIVACY.ur.md](PRIVACY.ur.md) (قانونی طور پر مستند: [PRIVACY.md](PRIVACY.md))۔
 
 ## مصنف
 

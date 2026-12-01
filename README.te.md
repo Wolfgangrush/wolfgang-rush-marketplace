@@ -2,7 +2,7 @@
 
 > ⚠️ **ఈ అనువాదం సమాజ-సహకారానికి తెరిచి ఉంది.** మెరుగుదలల కోసం, [issue](https://github.com/Wolfgangrush/wolfgang-rush-marketplace/issues) తెరవండి లేదా pull request పంపండి.
 
-Claude Code కోసం open-source plugin కుటుంబం — భారతీయ న్యాయస్థానాలకు litigation drafting కోసం. పద్నాలుగు న్యాయస్థాన-నిర్దిష్ట drafting plugins, ప్రతిదీ ఆరు-agent pipeline (Reader → Format → Drafter → Verifier → Refiner → Overseer) తో.
+Claude Code కోసం open-source plugin కుటుంబం — భారతీయ న్యాయస్థానాలకు litigation drafting కోసం. పద్నాలుగు న్యాయస్థాన-నిర్దిష్ట drafting plugins, ప్రతిదీ ఆరు-agent pipeline (Reader → Formatter → Drafter → Verifier → Refiner → Overseer) తో.
 
 MIT లైసెన్స్ క్రింద. telemetry లేదు. user account లేదు. పూర్తిగా మీ స్థానిక Claude Code installation లో నడుస్తుంది.
 
@@ -27,13 +27,13 @@ MIT లైసెన్స్ క్రింద. telemetry లేదు. user ac
 
 ## 14 plugins
 
-ప్రతి plugin కోసం release link లతో ప్రధాన README యొక్క **The 14 plugins** పట్టికను చూడండి.
+ప్రతి plugin కోసం source repository link లతో ప్రధాన README యొక్క **The 14 plugins** పట్టికను చూడండి.
 
 ---
 
 ## గోప్యత
 
-Wolgang Rush plugin కుటుంబం మీ ఏ data ను కూడా **సేకరించదు, నిల్వ చేయదు, లేదా ప్రసారం చేయదు.** అన్నీ మీ స్థానిక Claude Code installation లో నడుస్తాయి. పూర్తి వివరాలు: [PRIVACY.md](PRIVACY.md)
+Wolfgang Rush plugin కుటుంబం ప్రచురణకర్త కోసం మీ ఏ data ను కూడా **సేకరించదు లేదా నిల్వ చేయదు**, కానీ మీరు లోడ్ చేసే case documents మరియు prompts మీరు ఉపయోగించే AI model కు (Anthropic యొక్క Claude API — Claude లేదా Gemini) పంపబడతాయి, మరియు ఆ model అసలు పేర్లు, సంఖ్యలు మరియు అంకెలను చూస్తుంది. `case-facts.md` లోని `[Placeholder]` లేబుల్స్ drafting సహాయం మాత్రమే, **గోప్యతా నియంత్రణ కాదు**. గోప్యత అవసరమైతే, పత్రాలను లోడ్ చేసే ముందు క్లయింట్ గుర్తింపు వివరాలను తొలగించండి లేదా దాచండి (దీని కోసం ప్రత్యేకమైన [pseudonymisation-gateway](https://github.com/Wolfgangrush/pseudonymisation-gateway) repository ను ఐచ్ఛిక మాన్యువల్ దశగా చేతితో ఉపయోగించవచ్చు). పూర్తి వివరాలు: [PRIVACY.te.md](PRIVACY.te.md) (న్యాయపరంగా అధికారిక సంస్కరణ: [PRIVACY.md](PRIVACY.md)).
 
 ## రచయిత
 

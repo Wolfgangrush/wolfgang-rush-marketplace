@@ -2,7 +2,7 @@
 
 > ⚠️ **இந்த மொழிபெயர்ப்பு சமூகப் பங்களிப்புக்குத் திறந்துள்ளது.** திருத்தங்களுக்கு, [issue](https://github.com/Wolfgangrush/wolfgang-rush-marketplace/issues) திறக்கவும் அல்லது pull request அனுப்பவும்.
 
-Claude Code-க்கான திறந்த-மூல plugin குடும்பம் — இந்திய நீதிமன்றங்களுக்கான வழக்கு-வரைவுக்கு (litigation drafting). பதினான்கு நீதிமன்ற-குறிப்பிட்ட drafting plugin, ஒவ்வொன்றும் ஆறு-agent pipeline (Reader → Format → Drafter → Verifier → Refiner → Overseer) கொண்டது.
+Claude Code-க்கான திறந்த-மூல plugin குடும்பம் — இந்திய நீதிமன்றங்களுக்கான வழக்கு-வரைவுக்கு (litigation drafting). பதினான்கு நீதிமன்ற-குறிப்பிட்ட drafting plugin, ஒவ்வொன்றும் ஆறு-agent pipeline (Reader → Formatter → Drafter → Verifier → Refiner → Overseer) கொண்டது.
 
 MIT உரிமத்தின் கீழ். telemetry இல்லை. user account இல்லை. முழுவதும் உங்கள் உள்ளூர் Claude Code installation-இல் இயங்குகிறது.
 
@@ -27,13 +27,13 @@ MIT உரிமத்தின் கீழ். telemetry இல்லை. user
 
 ## 14 plugin-கள்
 
-ஒவ்வொரு plugin-க்கும் release link-களுடன் முதன்மை README-இன் **The 14 plugins** அட்டவணையைப் பார்க்கவும்.
+ஒவ்வொரு plugin-க்கும் source repository link-களுடன் முதன்மை README-இன் **The 14 plugins** அட்டவணையைப் பார்க்கவும்.
 
 ---
 
 ## தனியுரிமை
 
-Wolfgang Rush plugin குடும்பம் உங்கள் எந்த data-வையும் **சேகரிக்காது, சேமிக்காது, அனுப்பாது.** எல்லாமே உங்கள் உள்ளூர் Claude Code installation-இல் இயங்குகிறது. முழு விவரம்: [PRIVACY.md](PRIVACY.md)
+Wolfgang Rush plugin குடும்பம் வெளியீட்டாளருக்காக உங்கள் எந்த data-வையும் **சேகரிக்கவோ சேமிக்கவோ செய்யாது**, ஆனால் நீங்கள் ஏற்றும் case documents மற்றும் prompts நீங்கள் பயன்படுத்தும் AI model-க்கு (Anthropic-ன் Claude API — Claude அல்லது Gemini) அனுப்பப்படுகின்றன, மேலும் அந்த model உண்மையான பெயர்கள், எண்கள் மற்றும் விவரங்களைப் பார்க்கிறது. `case-facts.md`-இல் உள்ள `[Placeholder]` குறியீடுகள் வரைவு உதவி மட்டுமே, **தனியுரிமைக் கட்டுப்பாடு அல்ல**. இரகசியத்தன்மை தேவைப்பட்டால், ஆவணங்களை ஏற்றுவதற்கு முன் வாடிக்கையாளர் அடையாள விவரங்களை நீக்கவும் அல்லது மறைக்கவும் (இதற்குத் தனிப்பட்ட [pseudonymisation-gateway](https://github.com/Wolfgangrush/pseudonymisation-gateway) repository-ஐ விருப்பமான கைமுறைப் படியாகப் பயன்படுத்தலாம்). முழு விவரம்: [PRIVACY.ta.md](PRIVACY.ta.md) (சட்டப்பூர்வமாக அதிகாரபூர்வமானது: [PRIVACY.md](PRIVACY.md)).
 
 ## ஆசிரியர்
 

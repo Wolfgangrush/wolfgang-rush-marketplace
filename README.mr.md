@@ -2,7 +2,7 @@
 
 > ⚠️ **हे भाषांतर समुदाय-योगदानास खुले आहे.** सुधारणा सुचवण्यासाठी कृपया [issue](https://github.com/Wolfgangrush/wolfgang-rush-marketplace/issues) उघडा किंवा pull request पाठवा.
 
-Claude Code साठी ओपन-सोर्स प्लगइन कुटुंब — भारतीय न्यायालयांसमोरील खटला-मसुदा (litigation drafting) तयार करण्यासाठी. चौदा न्यायालय-विशिष्ट drafting प्लगइन, प्रत्येक सहा-एजंट pipeline (Reader → Format → Drafter → Verifier → Refiner → Overseer) सोबत.
+Claude Code साठी ओपन-सोर्स प्लगइन कुटुंब — भारतीय न्यायालयांसमोरील खटला-मसुदा (litigation drafting) तयार करण्यासाठी. चौदा न्यायालय-विशिष्ट drafting प्लगइन, प्रत्येक सहा-एजंट pipeline (Reader → Formatter → Drafter → Verifier → Refiner → Overseer) सोबत.
 
 MIT परवान्याअंतर्गत. कोणतीही telemetry नाही. कोणतेही user account नाही. संपूर्णपणे आपल्या स्थानिक Claude Code installation मध्ये चालते.
 
@@ -27,13 +27,13 @@ MIT परवान्याअंतर्गत. कोणतीही telemet
 
 ## 14 प्लगइन
 
-मुख्य README ची **The 14 plugins** तक्त्यात प्रत्येक प्लगइनसाठी release link दिले आहेत.
+मुख्य README ची **The 14 plugins** तक्त्यात प्रत्येक प्लगइनसाठी source repository link दिले आहेत.
 
 ---
 
 ## गोपनीयता
 
-Wolfgang Rush प्लगइन कुटुंब आपला कोणताही data **गोळा, साठवत, किंवा पाठवत नाही.** सर्व काही आपल्या स्थानिक Claude Code installation मध्ये चालते. संपूर्ण तपशील: [PRIVACY.md](PRIVACY.md)
+Wolfgang Rush प्लगइन कुटुंब प्रकाशकासाठी आपला कोणताही data **गोळा किंवा साठवत नाही**, परंतु आपण लोड केलेले case documents आणि prompts आपण वापरत असलेल्या AI model ला (Anthropic चे Claude API — Claude किंवा Gemini) पाठवले जातात आणि model ला खरी नावे, क्रमांक आणि आकडे दिसतात. `case-facts.md` मधील `[Placeholder]` लेबले हे केवळ मसुदा-लेखनाचे साधन आहेत, **गोपनीयता नियंत्रण नाहीत**. गोपनीयतेची आवश्यकता असल्यास, दस्तऐवज लोड करण्यापूर्वी अशिलाची ओळख पटवणारी माहिती काढून टाका किंवा लपवा (यासाठी स्वतंत्र [pseudonymisation-gateway](https://github.com/Wolfgangrush/pseudonymisation-gateway) repository ऐच्छिक मॅन्युअल पायरी म्हणून हाताने वापरता येते). संपूर्ण तपशील: [PRIVACY.mr.md](PRIVACY.mr.md) (कायदेशीरदृष्ट्या प्रामाणिक: [PRIVACY.md](PRIVACY.md)).
 
 ## लेखक
 

@@ -6,9 +6,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you for taking the time to report a bug. Please file plugin-specific defects on the **specific plugin's repository**, not on this marketplace repo. The full plugin list is in the [README](../README.md).
+        Thank you for taking the time to report a bug. Please file plugin-specific defects on the **specific plugin's repository**, not on this marketplace repo. The full plugin list is in the [README](https://github.com/Wolfgangrush/wolfgang-rush-marketplace/blob/main/README.md).
 
-        If this is a security vulnerability, please do not file a public issue. See [SECURITY.md](../SECURITY.md) for private disclosure channels.
+        If this is a security vulnerability, please do not file a public issue. See [SECURITY.md](https://github.com/Wolfgangrush/wolfgang-rush-marketplace/blob/main/SECURITY.md) for private disclosure channels.
 
   - type: input
     id: plugin

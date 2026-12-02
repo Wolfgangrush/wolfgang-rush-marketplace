@@ -1,5 +1,5 @@
 {
-  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace",
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
   "name": "wolfgang-rush",
   "description": "Wolfgang Rush \u2014 open-source Claude Code plugin family for Indian-court litigation drafting. 14 court-specific drafting plugins (Supreme Court, all High Courts, District Courts, MACT, Family, Consumer, Banking, IP, Tax, Labour, Property, Contracts, Company tribunals, Rent Control). Each plugin ships a 6-agent drafting pipeline (Reader \u2192 Formatter \u2192 Drafter \u2192 Verifier \u2192 Refiner \u2192 Overseer) with court-config-aware skeletons.",
   "version": "0.1.0",

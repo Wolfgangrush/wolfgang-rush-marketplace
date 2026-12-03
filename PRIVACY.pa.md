@@ -11,7 +11,7 @@
 
 ## 1. Data ਇਕੱਠਾ ਕਰਨਾ
 
-Wolfgang Rush plugin ਪਰਿਵਾਰ **ਤੁਹਾਡਾ ਕੋਈ data ਇਕੱਠਾ ਨਹੀਂ ਕਰਦਾ, ਸਟੋਰ ਨਹੀਂ ਕਰਦਾ, ਜਾਂ ਪ੍ਰਸਾਰਿਤ ਨਹੀਂ ਕਰਦਾ** — ਨਾ ਪ੍ਰਕਾਸ਼ਕ ਨੂੰ, ਨਾ ਕਿਸੇ ਤੀਜੀ ਧਿਰ ਨੂੰ।
+Wolfgang Rush plugin ਪਰਿਵਾਰ **ਤੁਹਾਡਾ ਕੋਈ data ਇਕੱਠਾ ਨਹੀਂ ਕਰਦਾ, ਸਟੋਰ ਨਹੀਂ ਕਰਦਾ, ਜਾਂ ਪ੍ਰਸਾਰਿਤ ਨਹੀਂ ਕਰਦਾ** — ਨਾ ਪ੍ਰਕਾਸ਼ਕ ਨੂੰ, ਨਾ ਪ੍ਰਕਾਸ਼ਕ ਵੱਲੋਂ ਚਲਾਈ ਜਾਂਦੀ ਕਿਸੇ ਤੀਜੀ ਧਿਰ ਨੂੰ।
 
 ## 2. Plugins ਕਿਵੇਂ ਕੰਮ ਕਰਦੇ ਹਨ
 
@@ -21,7 +21,7 @@ Wolfgang Rush plugin ਪਰਿਵਾਰ **ਤੁਹਾਡਾ ਕੋਈ data ਇ�
 
 ## 3. Anthropic ਨੂੰ ਭੇਜਿਆ Data
 
-Plugin ਦੀ ਵਰਤੋਂ ਨਾਲ user prompts ਅਤੇ case-folder contents ਤੁਹਾਡੇ ਆਪਣੇ Claude Code installation ਰਾਹੀਂ Anthropic ਦੇ Claude API ਨੂੰ ਭੇਜੇ ਜਾਂਦੇ ਹਨ। ਉਹ data flow **Anthropic ਦੀ Privacy Policy** ਅਧੀਨ ਪ੍ਰਬੰਧਿਤ ਹੈ, ਜੋ https://www.anthropic.com/legal/privacy ਤੇ ਉਪਲਬਧ ਹੈ।
+Plugin ਦੀ ਵਰਤੋਂ ਨਾਲ user prompts ਅਤੇ case-folder contents ਤੁਹਾਡੇ ਆਪਣੇ Claude Code installation ਰਾਹੀਂ Anthropic ਦੇ Claude API ਨੂੰ ਭੇਜੇ ਜਾਂਦੇ ਹਨ। ਉਹ data flow https://www.anthropic.com/legal/privacy ਤੇ ਉਪਲਬਧ **Anthropic ਦੀ Privacy Policy** ਅਤੇ ਉਪਯੋਗਕਰਤਾ ਦੀ Claude Code subscription ਤੇ ਲਾਗੂ ਹੋਣ ਵਾਲੀਆਂ Anthropic ਦੀਆਂ ਵਪਾਰਕ ਸ਼ਰਤਾਂ ਅਧੀਨ ਪ੍ਰਬੰਧਿਤ ਹੈ।
 
 ਪ੍ਰਕਾਸ਼ਕ ਉਸ data flow ਵਿੱਚ ਇੱਕ ਧਿਰ ਨਹੀਂ ਹਨ, user prompts ਜਾਂ case-folder contents ਤੱਕ ਕੋਈ ਪਹੁੰਚ ਨਹੀਂ ਹੈ, ਅਤੇ ਕਿਸੇ ਵੀ generated output ਦੀ ਕਾਪੀ ਪ੍ਰਾਪਤ ਨਹੀਂ ਕਰਦੇ।
 
@@ -31,11 +31,28 @@ Plugins ਲਈ ਕੋਈ user account, login, ਜਾਂ ਪਛਾਣ ਕਦਮ �
 
 ## 5. Source code ਪਾਰਦਰਸ਼ਤਾ
 
-ਪੂਰਾ plugin source code MIT License ਅਧੀਨ https://github.com/Wolfgangrush ਤੇ ਪ੍ਰਕਾਸ਼ਿਤ ਹੈ। ਉਪਯੋਗਕਰਤਾ, system administrators, ਅਤੇ security reviewers ਕਿਸੇ ਵੀ ਸਮੇਂ plugin code ਦੀ ਹਰ ਲਾਈਨ ਜਾਂਚ ਸਕਦੇ ਹਨ।
+ਪੂਰਾ plugin source code MIT License ਅਧੀਨ https://github.com/Wolfgangrush ਤੇ ਪ੍ਰਕਾਸ਼ਿਤ ਹੈ। ਉਪਯੋਗਕਰਤਾ, system administrators, ਅਤੇ security reviewers ਕਿਸੇ ਵੀ ਸਮੇਂ plugin code ਦੀ ਹਰ ਲਾਈਨ ਜਾਂਚ ਸਕਦੇ ਹਨ। ਇਸ ਵਿੱਚ ਕੋਈ ਬੰਦ ਹਿੱਸਾ, ਕੋਈ obfuscated binary, ਅਤੇ ਕੋਈ remote-loaded code path ਨਹੀਂ ਹੈ।
 
-## 6. ਪੇਸ਼ੇਵਰ ਗੋਪਨੀਯਤਾ
+## 6. ਬੱਚੇ
 
-ਉਪਯੋਗਕਰਤਾਵਾਂ ਨੂੰ — ਖਾਸ ਕਰਕੇ ਵਕੀਲਾਂ ਅਤੇ law-firm staff ਨੂੰ — ਨੋਟ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ ਕਿ Claude Code ਨੂੰ ਦਿੱਤੇ ਗਏ case-folder contents ਵਿੱਚ Bharatiya Sakshya Adhiniyam 2023 ਦੀ ਧਾਰਾ 132 / Indian Evidence Act 1872 ਦੀ ਧਾਰਾ 126 ਅਧੀਨ advocate-client confidentiality ਜਾਂ ਹੋਰ ਪੇਸ਼ੇਵਰ-ਗੋਪਨੀਯਤਾ ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਨੂੰ ਆਕਰਸ਼ਿਤ ਕਰਨ ਵਾਲੀ ਸਮੱਗਰੀ ਹੋ ਸਕਦੀ ਹੈ। Plugin ਨੂੰ ਕਿਹੜੀ ਸਮੱਗਰੀ ਦੇਣੀ ਹੈ ਦਾ ਫੈਸਲਾ ਤੁਹਾਡੀ ਪੇਸ਼ੇਵਰ ਜ਼ਿੰਮੇਵਾਰੀ ਹੈ।
+ਇਹ plugins ਯੋਗ ਵਕੀਲਾਂ, law-firm staff, in-house counsel, ਅਤੇ ਸਿਖਲਾਈ ਪ੍ਰਾਪਤ paralegal ਕਰਮਚਾਰੀਆਂ ਦੀ ਵਰਤੋਂ ਲਈ ਪੇਸ਼ੇਵਰ ਕਾਨੂੰਨੀ drafting ਟੂਲ ਹਨ। ਇਹ 13 ਸਾਲ ਤੋਂ ਘੱਟ ਉਮਰ ਦੇ ਬੱਚਿਆਂ ਲਈ ਨਿਰਦੇਸ਼ਿਤ, ਮਾਰਕੀਟ ਕੀਤੇ, ਜਾਂ ਵਰਤੋਂ ਲਈ ਨਹੀਂ ਹਨ।
+
+## 7. ਪੇਸ਼ੇਵਰ ਗੋਪਨੀਯਤਾ
+
+ਉਪਯੋਗਕਰਤਾਵਾਂ ਨੂੰ — ਖਾਸ ਕਰਕੇ ਵਕੀਲਾਂ ਅਤੇ law-firm staff ਨੂੰ — ਨੋਟ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ ਕਿ Claude Code ਨੂੰ ਦਿੱਤੇ ਗਏ case-folder contents ਵਿੱਚ Bharatiya Sakshya Adhiniyam 2023 ਦੀ ਧਾਰਾ 132 / Indian Evidence Act 1872 ਦੀ ਧਾਰਾ 126 ਅਧੀਨ advocate-client confidentiality ਜਾਂ ਹੋਰ ਪੇਸ਼ੇਵਰ-ਗੋਪਨੀਯਤਾ ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਨੂੰ ਆਕਰਸ਼ਿਤ ਕਰਨ ਵਾਲੀ ਸਮੱਗਰੀ ਹੋ ਸਕਦੀ ਹੈ। Plugin ਨੂੰ ਕਿਹੜੀ ਸਮੱਗਰੀ ਦੇਣੀ ਹੈ ਦਾ ਫੈਸਲਾ ਤੁਹਾਡੀ ਪੇਸ਼ੇਵਰ ਜ਼ਿੰਮੇਵਾਰੀ ਹੈ ਅਤੇ ਲਾਗੂ ਬਾਰ-ਕਾਊਂਸਿਲ ਨਿਯਮਾਂ ਅਤੇ ਮੁਵੱਕਿਲ ਸਮਝੌਤੇ ਦੀਆਂ ਸ਼ਰਤਾਂ ਅਨੁਸਾਰ ਲਿਆ ਜਾਣਾ ਚਾਹੀਦਾ ਹੈ।
+
+## 8. ਇਸ ਨੀਤੀ ਵਿੱਚ ਤਬਦੀਲੀਆਂ
+
+ਇਸ ਗੋਪਨੀਯਤਾ ਨੀਤੀ ਵਿੱਚ ਕੋਈ ਵੀ ਤਬਦੀਲੀ https://github.com/Wolfgangrush/wolfgang-rush-marketplace ਦੇ ਜਨਤਕ Git ਇਤਿਹਾਸ ਵਿੱਚ commit ਕੀਤੀ ਜਾਵੇਗੀ ਅਤੇ marketplace README ਵਿੱਚ ਐਲਾਨੀ ਜਾਵੇਗੀ। ਹਰ ਮਹੱਤਵਪੂਰਨ ਤਬਦੀਲੀ ਤੇ ਇਸ ਦਸਤਾਵੇਜ਼ ਦੇ ਸਿਖਰ ਤੇ ਪ੍ਰਭਾਵੀ ਮਿਤੀ ਅੱਪਡੇਟ ਕੀਤੀ ਜਾਵੇਗੀ।
+
+## 9. ਸੰਪਰਕ
+
+ਗੋਪਨੀਯਤਾ ਸੰਬੰਧੀ ਸਵਾਲ, ਸੁਰੱਖਿਆ ਖੁਲਾਸੇ, ਅਤੇ plugin data ਵਿਹਾਰ ਬਾਰੇ ਸਵਾਲ:
+advrushikeshravindramahajan@gmail.com
+
+## 10. ਬੇਦਾਅਵਾ
+
+ਇਹ ਗੋਪਨੀਯਤਾ ਨੀਤੀ ਸਿਰਫ਼ Wolfgang Rush plugin ਪਰਿਵਾਰ ਦੀਆਂ data-ਪ੍ਰਥਾਵਾਂ ਦੀ ਸਥਿਤੀ ਦਾ ਵਰਣਨ ਕਰਦੀ ਹੈ। ਇਹ Anthropic Privacy Policy, Anthropic Acceptable Use Policy, ਜਾਂ Claude Code ਜਾਂ ਉਪਯੋਗਕਰਤਾ ਦੀ Anthropic API ਵਰਤੋਂ ਤੇ ਲਾਗੂ ਹੋਣ ਵਾਲੀਆਂ ਕਿਸੇ ਵੀ ਹੋਰ ਸ਼ਰਤਾਂ ਨੂੰ ਬਦਲਦੀ, ਰੱਦ ਕਰਦੀ, ਜਾਂ ਵਧਾਉਂਦੀ ਨਹੀਂ ਹੈ।
 
 ---
 

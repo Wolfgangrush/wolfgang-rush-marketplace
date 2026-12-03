@@ -48,7 +48,7 @@ Plugins کے لیے کوئی user account، login، یا شناخت قدم ضر�
 ## 9. رابطہ
 
 رازداری سے متعلق سوالات، سیکیورٹی انکشافات، اور plugin data رویے کے بارے میں سوالات:
-adrushikeshravindramahajan@gmail.com
+advrushikeshravindramahajan@gmail.com
 
 ## 10. دستبرداری
 
